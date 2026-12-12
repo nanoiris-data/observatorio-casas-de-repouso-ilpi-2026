@@ -7,12 +7,12 @@ authors:
     website: "https://nanoiris.com"
     email: "intelligence@nanoiris.com"
 version: "2026.12"
-date-released: 2026-12-09
-doi: "10.5281/zenodo.25017687"
+date-released: 2026-12-11
+doi: "10.5281/zenodo.25109254"
 license: CC-BY-4.0
 url: "https://casasderepousodobrasil.com.br/observatorio"
-repository: "https://doi.org/10.5281/zenodo.25017687"
-abstract: "Aggregated tables from the 2026 Observatory of nursing homes and long-term care facilities for older people (ILPIs) in Brazil by NanoIris for Casas de Repouso do Brasil: 11,193 establishments with an active CNPJ registered as long-term care facilities for older people, by state and by municipality (municipalities with at least 8), compared with the population aged 60+ from the 2022 IBGE Census, and the social-assistance care network for older people from the SUAS Census 2024 (units, places, residents). No institution or personal names, no CNPJ. Not medical content nor an assessment of institutions. Data in Portuguese; licence CC BY 4.0."
+repository: "https://doi.org/10.5281/zenodo.25109254"
+abstract: "Aggregated tables from the 2026 Observatory of nursing homes and long-term care facilities for older people (ILPIs) in Brazil by NanoIris for Casas de Repouso do Brasil, 2nd (national) edition: 11,193 establishments with an active CNPJ registered as long-term care facilities for older people, by state, region, state capital and municipality (municipalities with at least 8), compared with the population aged 60+ from the 2022 IBGE Census, the share of non-profit operators, and the social-assistance care network for older people from the SUAS Census 2024 (units, places, residents, places per 1,000 people aged 60+). No institution or personal names, no CNPJ. Not medical content nor an assessment of institutions. Data in Portuguese; licence CC BY 4.0."
 keywords:
   - "casa de repouso"
   - "ILPI"
